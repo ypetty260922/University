@@ -2,6 +2,9 @@
 # Huggingface
 https://huggingface.co/studypetty
 
+# Tiktok
+https://www.tiktok.com/@studypetty261006
+
 # IT Project ENG
 
 ## Project Work Based on HTML
