@@ -5,6 +5,9 @@ https://huggingface.co/studypetty
 # Tiktok
 https://www.tiktok.com/@studypetty261006
 
+# Youtube
+https://www.youtube.com/@Study_with_Petty
+
 # IT Project ENG
 
 ## Project Work Based on HTML
